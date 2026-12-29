@@ -479,17 +479,19 @@ section {
     align-items: flex-end;
     /* Coloca la imagen en la parte inferior del círculo */
     justify-content: center;
-    overflow: hidden;
+    overflow: visible;
 }
 
 .profile-img {
-    width: 100%;
-    height: 100%;
+    width: 110%;
+    height: 140%;
     object-fit: cover;
+    object-position: top center;
     display: block;
     position: absolute;
-    bottom: -10px;
+    bottom: -50px;
     /* Ajusta la posición para que parezca que está parado en el borde */
+    z-index: 2;
 }
 
 .client-badge {

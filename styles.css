@@ -659,7 +659,7 @@ section {
 /* From Uiverse.io by ElSombrero2 */
 .card {
     overflow: visible;
-    width: 300px;
+    width: 100%;
     height: 450px;
 }
 
@@ -764,6 +764,74 @@ section {
     height: 99%;
     /* Fondo con imagen del proyecto y overlay para legibilidad */
     background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("img/lamteatro.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 5px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.back-content.artgunshop {
+    position: absolute;
+    width: 99%;
+    height: 99%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("img/Artgun_logo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 5px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.back-content.milaneseria {
+    position: absolute;
+    width: 99%;
+    height: 99%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("img/LaMilaneseria_logo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 5px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.back-content.refortmateriales {
+    position: absolute;
+    width: 99%;
+    height: 99%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("img/RefortMateriales_Logo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 5px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.back-content.beedolce {
+    position: absolute;
+    width: 99%;
+    height: 99%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("img/BeeDolce_logo.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -904,11 +972,14 @@ section {
 
 
 .tarjetasquesedanvuelta {
-    display: flex;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
     gap: 40px;
     margin-top: 40px;
     margin-bottom: 40px;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 @media (max-width: 768px) {
@@ -917,8 +988,7 @@ section {
     }
 
     .tarjetasquesedanvuelta {
-        flex-direction: column;
-        align-items: center;
+        grid-template-columns: 1fr;
     }
 
     .education-grid {
@@ -936,8 +1006,7 @@ section {
     }
 
     .tarjetasquesedanvuelta {
-        flex-direction: column;
-        align-items: center;
+        grid-template-columns: 1fr;
     }
 
     .education-grid {

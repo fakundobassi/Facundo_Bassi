@@ -292,7 +292,7 @@ section {
     justify-content: space-between;
     align-items: center;
     padding: 20px 5%;
-    background-color: rgba(0, 0, 0, 0.2);
+    background-color: rgba(0, 0, 0, 0.7);
     /* Fondo semitransparente para el efecto flotante */
     position: sticky;
     top: 0;
@@ -316,6 +316,51 @@ section {
 
 .navbar nav a:hover {
     color: var(--color-primary-blue);
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+    order: 2;
+}
+
+.hamburger span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: var(--color-text-light);
+    margin: 5px 0;
+    transition: 0.3s;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .navbar nav {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: rgba(0, 0, 0, 0.9);
+        padding: 20px 0;
+    }
+
+    .navbar nav a {
+        margin: 10px 0;
+        text-align: center;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    #menu-toggle:checked~nav {
+        display: flex;
+    }
 }
 
 /* --- Hero Section (Principal) --- */
@@ -379,9 +424,30 @@ section {
 
 /* Media query para dispositivos móviles */
 @media (max-width: 768px) {
+    .hero-content {
+        flex-direction: column-reverse;
+        padding-top: 50px;
+    }
+
+    .text-side {
+        max-width: 100%;
+        text-align: center;
+        margin-top: 40px;
+    }
+
+    .text-side h2 {
+        text-align: center;
+    }
+
+    .image-side {
+        width: 300px;
+        height: 300px;
+    }
+
     .todoslosbotonesfuturistas {
         flex-direction: column;
         align-items: center;
+        justify-content: center;
     }
 }
 
@@ -638,12 +704,12 @@ section {
     animation: rotation_481 5000ms infinite linear;
 }
 
-.back-content.pensa {
+.back-content.hielosaladillo {
     position: absolute;
     width: 99%;
     height: 99%;
     /* Fondo con imagen del proyecto y overlay para legibilidad */
-    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("img/pensa.png");
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("img/hielosaladillo.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -692,15 +758,71 @@ section {
     gap: 30px;
 }
 
-.back-content.blackavalone {
+.back-content.lamteatro {
     position: absolute;
     width: 99%;
     height: 99%;
     /* Fondo con imagen del proyecto y overlay para legibilidad */
-    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("img/blackavalone.jpg");
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("img/lamteatro.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    border-radius: 5px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.back-content.artgunshop {
+    position: absolute;
+    width: 99%;
+    height: 99%;
+    background: linear-gradient(135deg, #4a40d5 0%, #9d4edd 100%);
+    border-radius: 5px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.back-content.milaneseria {
+    position: absolute;
+    width: 99%;
+    height: 99%;
+    background: linear-gradient(135deg, #ff8866 0%, #ffbb66 100%);
+    border-radius: 5px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.back-content.refortmateriales {
+    position: absolute;
+    width: 99%;
+    height: 99%;
+    background: linear-gradient(135deg, #20c997 0%, #00e6f6 100%);
+    border-radius: 5px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.back-content.beedolce {
+    position: absolute;
+    width: 99%;
+    height: 99%;
+    background: linear-gradient(135deg, #8b4513 0%, #d2691e 100%);
     border-radius: 5px;
     color: white;
     display: flex;
@@ -843,4 +965,70 @@ section {
     gap: 40px;
     margin-top: 40px;
     margin-bottom: 40px;
+}
+
+@media (max-width: 768px) {
+    .dreamer-text {
+        display: none;
+    }
+
+    .tarjetasquesedanvuelta {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .education-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.mobile-footer {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .dreamer-text {
+        display: none;
+    }
+
+    .tarjetasquesedanvuelta {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .education-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .desktop-footer {
+        display: none;
+    }
+
+    .mobile-footer {
+        display: block;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background-color: var(--color-primary-blue);
+        padding: 15px;
+        text-align: center;
+        z-index: 1000;
+        box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.3);
+    }
+
+    .whatsapp-btn {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 18px;
+    }
+
+    .whatsapp-btn i {
+        margin-right: 8px;
+    }
+
+    body {
+        padding-bottom: 70px;
+    }
 }

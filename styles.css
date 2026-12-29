@@ -780,7 +780,10 @@ section {
     position: absolute;
     width: 99%;
     height: 99%;
-    background: linear-gradient(135deg, #4a40d5 0%, #9d4edd 100%);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("img/Artgun_logo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     border-radius: 5px;
     color: white;
     display: flex;
@@ -794,7 +797,10 @@ section {
     position: absolute;
     width: 99%;
     height: 99%;
-    background: linear-gradient(135deg, #ff8866 0%, #ffbb66 100%);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("img/LaMilaneseria_logo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     border-radius: 5px;
     color: white;
     display: flex;
@@ -808,7 +814,10 @@ section {
     position: absolute;
     width: 99%;
     height: 99%;
-    background: linear-gradient(135deg, #20c997 0%, #00e6f6 100%);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("img/RefortMateriales_Logo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     border-radius: 5px;
     color: white;
     display: flex;
@@ -822,7 +831,10 @@ section {
     position: absolute;
     width: 99%;
     height: 99%;
-    background: linear-gradient(135deg, #8b4513 0%, #d2691e 100%);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url("img/BeeDolce_logo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     border-radius: 5px;
     color: white;
     display: flex;
